@@ -1,0 +1,3 @@
+0
+SimpleGoal:Marathon,Run a full marathon,1000,False
+EternalGoal:Scriptures,Read the scriptures,100
